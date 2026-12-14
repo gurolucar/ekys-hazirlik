@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası – EKYS Hazırlık</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}
+h1{font-size:1.6em}h2{font-size:1.15em;margin-top:1.6em}
+.tarih{color:#666}
+</style>
+</head>
+<body>
+<h1>Gizlilik Politikası – EKYS Hazırlık</h1>
+<p class="tarih">Son güncelleme: Aralık 2026</p>
+
+<h2>Topladığımız veriler</h2>
+<p>Uygulama kişisel veri toplamaz. Uygulamada hesap, giriş, reklam, analiz ya da takip aracı yoktur.</p>
+
+<h2>Cihazınızda saklananlar</h2>
+<p>Çözdüğünüz sorular, deneme sonuçlarınız, okuduğunuz özetler ve yıldızladığınız sorular yalnızca kendi cihazınızda tutulur. Bu bilgiler uygulamayı sildiğinizde ya da "İlerlemeyi sıfırla" seçeneğini kullandığınızda silinir.</p>
+
+<h2>Hatalı soru bildirimi</h2>
+<p>Hatalı bir soruyu bildirmek istediğinizde cihazınızın e-posta uygulaması açılır. E-postayı gönderip göndermemek size kalmıştır. Gönderdiğiniz bilgiler yalnızca soruyu düzeltmek için kullanılır.</p>
+
+<h2>Bağımsızlık</h2>
+<p>Bu uygulama bağımsız bir hazırlık aracıdır. Millî Eğitim Bakanlığı ya da başka bir kamu kurumuyla bağlantısı yoktur. Mevzuat metinleri mevzuat.gov.tr'den alınmıştır.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız için: <a href="mailto:mebsoru@gmail.com">mebsoru@gmail.com</a></p>
+</body>
+</html>
